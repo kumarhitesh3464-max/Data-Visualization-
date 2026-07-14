@@ -1,5 +1,6 @@
 # 📊 PRODIGY_DS_01 – Data Visualization
-https://github.com/kumarhitesh3464-max/Data-Visualization-/blob/main/Task-01.ipynb
+Source Code
+[Open Jupyter Notebook](https://github.com/kumarhitesh3464-max/Data-Visualization-/blob/main/Task-01.ipynb)
 
 ## 📌 Overview
 
